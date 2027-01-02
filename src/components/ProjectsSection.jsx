@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { ExternalLink, Github } from "lucide-react";
+import { FaBehance } from "react-icons/fa";
 import { LuFigma } from "react-icons/lu";
 import { DecorativeFlower, SparkleStar } from "./DecorativeFlower";
 
@@ -134,7 +135,7 @@ const projects = [
     filterCategory: "UI/UX DESIGN",
     description: "A stylish E-commerce mobile UI designed in Figma, showcasing fashion products with a clean layout and bold visuals.",
     image: "/projects/E-commerce.png",
-    figmaUrl: "https://www.figma.com/proto/TLwuAbBQYWLs0pRVhUFRUX/App-Designing?page-id=0%3A1",
+    behanceUrl: "https://www.behance.net/gallery/260804335/Celeb-Fashion/modules/1531114075",
     bgClass: "bg-[#E0DAFE]/40",
   },
   {
@@ -335,6 +336,17 @@ export const ProjectsSection = () => {
                       title="Figma Prototype"
                     >
                       <LuFigma size={18} />
+                    </a>
+                  )}
+                  {project.behanceUrl && (
+                    <a
+                      href={project.behanceUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-[#2D283E] hover:text-[#E47E64] transition-colors"
+                      title="Behance Project"
+                    >
+                      <FaBehance size={18} />
                     </a>
                   )}
                   {project.githubUrl && (
